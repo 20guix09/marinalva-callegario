@@ -1,0 +1,27 @@
+MARINALVA CALLEGARIO — ARQUIVOS PARA HOSPEDAGEM
+
+1. Descompacte este ZIP.
+2. Envie todo o conteúdo para a pasta pública da sua hospedagem.
+3. Mantenha o index.html na raiz e preserve a pasta assets e suas subpastas.
+
+O site é estático: não precisa instalar dependências, compilar ou configurar banco de dados.
+
+Arquivos principais:
+- index.html: página de links.
+- tela-inicial.html: abertura independente; avança automaticamente para a página de links.
+- styles.css: estilos e versões para celular/computador.
+- app.js: abertura e compartilhamento.
+- config.js: configuração da abertura (2 segundos).
+- assets/: fotos, fontes, marcas e ícones.
+- favicon.ico: ícone alternativo da aba do navegador.
+
+O nome Guilherme Lima no rodapé aponta para:
+https://portfolio-guilherme-lima.vercel.app/
+
+ABERTURA EM VÍDEO
+Para substituir a abertura por um vídeo, coloque o arquivo dentro de assets e ajuste introVideo em config.js. A duração aceita pela abertura automática fica entre 1,5 e 2,5 segundos.
+
+METADADOS DE COMPARTILHAMENTO
+Depois de configurar seu domínio, você pode trocar o valor de og:image em index.html pela URL completa da imagem no seu domínio. A referência incluída usa assets/marinalva-hd.webp.
+
+As imagens e fontes estão incluídas. Os links das redes sociais, loja, cursos, livros e portfólio abrem seus respectivos sites.
